@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvProductPrice" type="id">Zz</item>
+    <item name="tvProductName" type="id">Zz</item>
+    <item name="imgProduct" type="id">ZzZ</item>
+    <item name="tvProductDescription" type="id">Z1</item>
+    <item name="tvProductPriceDetail" type="id">Z2</item>
+    <item name="tvProductNameDetail" type="id">Z3</item>
+    <item name="imgProductDetail" type="id">Z4</item>
+</resources>
